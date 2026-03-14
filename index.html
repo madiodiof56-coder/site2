@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de MADIODIO FALL - Développeur web spécialisé en HTML, CSS, JavaScript et React">
+    <meta name="keywords" content="développeur web, portfolio, MADIODIO FALL, HTML, CSS, JavaScript, React, UNCHK">
+    <meta name="author" content="MADIODIO FALL">
+    <meta property="og:title" content="Portfolio - MADIODIO FALL | Développeur Web">
+    <meta property="og:description" content="Portfolio de MADIODIO FALL - Développeur web créatif et passionné">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="IMG_E6056[1].JPG">
+    <title>Portfolio - MADIODIO FALL | Développeur Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="IMG_E6056[1].JPG" as="image">
+    <meta name="theme-color" content="#00f7ff">
+</head>
+<body>
+
+<header>
+    <nav class="navbar" role="navigation" aria-label="Menu principal">
+        <div class="logo"><span>MA</span>DIODIO FALL</div>
+        <ul class="nav-links" id="navLinks" role="menubar">
+            <li><a href="#accueil" role="menuitem">Accueil</a></li>
+            <li><a href="#apropos" role="menuitem">À propos</a></li>
+            <li><a href="#services" role="menuitem">Services</a></li>
+            <li><a href="#competences" role="menuitem">Compétences</a></li>
+            <li><a href="#projets" role="menuitem">Projets</a></li>
+            <li><a href="#contact" role="menuitem">Contact</a></li>
+        </ul>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+            <span aria-hidden="true">☰</span>
+        </button>
+    </nav>
+</header>
+
+<section id="accueil" class="hero" aria-labelledby="hero-title">
+    <div class="hero-content">
+        <div class="text">
+            <h1>Bonjour, c'est moi</h1>
+            <h2><span>MADIODIO FALL</span></h2>
+            <h3>Et je suis <span>Développeur web</span></h3>
+            <p>Je suis un développeur web en licence1 à unchk.
+            <br>Je crée des sites modernes et responsive.</p>
+            <div class="social-icons" role="navigation" aria-label="Réseaux sociaux">
+                <a href="#" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.405a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.04c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                </a>
+            </div>
+            <a href="#contact" class="btn" role="button">Me contacter</a>
+        </div>
+        <div class="image">
+            <img src="TQAR2020[1].JPG" alt="Photo de MADIODIO FALL, développeur web" loading="eager" fetchpriority="high">
+        </div>
+    </div>
+</section>
+
+<section id="apropos" class="section-animate">
+    <div class="content">
+        <h2>À propos de moi</h2>
+        <p>Je suis MADIODIO FALL, développeur web passionné et créatif. Spécialisé dans la création d'expériences numériques modernes et engageantes, je transforme les idées en projets web concrets et performants.</p>
+        <p>Mon expertise couvre HTML, CSS, JavaScript et les frameworks modernes. Je suis constamment en quête d'apprentissage pour maîtriser les dernières technologies et offrir des solutions innovantes.</p>
+        <p>Mon objectif : créer des interfaces élégantes, intuitives et adaptées aux besoins des utilisateurs, tout en garantissant une performance optimale et une expérience utilisateur exceptionnelle.</p>
+        <a href="#" class="btn-more">More About</a>
+    </div>
+    <div class="image">
+        <img src="HNIT2107[1].JPG" alt="Photo profil" loading="lazy">
+    </div>
+</section>
+<section class="services" id="services">
+    <h2 class="section-title section-animate"><span>Mes</span> Services</h2>
+    <div class="services-container">
+
+        <div class="service-card section-animate">
+            <h3>💻 Création de Site Web</h3>
+            <p>Création de sites modernes, responsive et performants avec HTML, CSS et JavaScript.</p>
+        </div>
+
+        <div class="service-card section-animate">
+            <h3>🎨 Intégration HTML / CSS</h3>
+            <p>Transformation de maquettes (Figma, XD) en sites web fidèles et optimisés.</p>
+        </div>
+
+        <div class="service-card section-animate">
+            <h3>⚡ Développement JavaScript</h3>
+            <p>Ajout d'interactions dynamiques : animations, sliders, formulaires interactifs.</p>
+  </div>
+
+        <div class="service-card section-animate">
+            <h3>📱 Responsive Design</h3>
+            <p>Adaptation parfaite sur mobile, tablette et ordinateur.</p>
+        </div>
+
+    </div>
+</section>
+</section>
+
+<section id="competences" class="section-animate">
+    <h2><span>Mes</span>Compétences</h2>
+    <div class="skills-container">
+        <div class="skill-card section-animate">
+            <div class="icon">
+<img width="48" height="48" src="https://img.icons8.com/color/48/html-5--v2.png" alt="html-5--v2"/>
+</div>
+            <h3>HTML</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. .</p>
+        </div>
+
+        <div class="skill-card section-animate">
+            <div class="icon">
+<img width="50" height="50" src="https://img.icons8.com/ios-filled/50/css3.png" alt="css3"/>
+            </div>
+            <h3>CSS</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. .</p>
+
+        </div>
+
+        <div class="skill-card section-animate">
+            <div class="icon">
+<img width="48" height="48" src="https://img.icons8.com/color/48/javascript--v1.png" alt="javascript--v1"/>
+            </div>
+            <h3>JavaScript</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. .</p>
+
+        </div>
+
+        <div class="skill-card section-animate">
+            <div class="icon">
+<img width="50" height="50" src="https://img.icons8.com/ios-filled/50/link--v1.png" alt="link--v1"/>
+            </div>
+            <h3>React</h3>
+         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. .</p>
+
+        </div>
+
+        <div class="skill-card section-animate">
+            <div class="icon">
+<img width="50" height="50" src="https://img.icons8.com/ios-filled/50/git.png" alt="git"/>
+            </div>
+             <h3>GitHub</h3>
+         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. .</p>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="projets" class="section-animate">
+    <h2><span>Mes</span> Projets</h2>
+    <div class="projets-container"></div>
+        <div class="projet section-animate">
+            <div class="projet-image">
+                <img src="083e5b91232625c90bfe52dc2859eb44.jpg" alt="Projet Spa Beauty" loading="lazy">
+            </div>
+            <div class="projet-content">
+                <h3>Site Spa Beauty</h3>
+                <div class="projet-tags">
+                    <span class="projet-tag">HTML</span>
+                    <span class="projet-tag">CSS</span>
+                    <span class="projet-tag">Responsive</span>
+                </div>
+                <p>Site vitrine réalisé en HTML et CSS avec barre de navigation et sections soins, tarifs et contact.</p>
+                <a href="#" class="projet-link">Voir le projet</a>
+            </div>
+        </div>
+
+        <div class="projet section-animate">
+            <div class="projet-image">
+                <img src="d2c180b6d64db3fdf163750d49c19340.jpg" alt="Projet Centre de Formation" loading="lazy">
+            </div>
+            <div class="projet-content">
+                <h3>Centre de Formation</h3>
+                <div class="projet-tags">
+                    <span class="projet-tag">HTML</span>
+                    <span class="projet-tag">CSS</span>
+                    <span class="projet-tag">JavaScript</span>
+                </div>
+                <p>Site responsive avec page accueil, formations, inscription et contact.</p>
+                <a href="#" class="projet-link">Voir le projet</a>
+            </div>
+        </div>
+
+        <div class="projet section-animate">
+            <div class="projet-image">
+                <img src="796dbf89150a2cc8991456b422dfe254.jpg" alt="Salle Fitness" loading="lazy">
+            </div>
+            <div class="projet-content">
+                <h3>Salle Fitness</h3>
+                <div class="projet-tags">
+                    <span class="projet-tag">HTML</span>
+                    <span class="projet-tag">CSS</span>
+                    <span class="projet-tag">Design</span>
+                </div>
+                <p>Site responsive avec page accueil, services, à propos, tarifs, et contact.</p>
+                <a href="#" class="projet-link">Voir le projet</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section-animate">
+    <h2><span>Mes</span> Contacts</h2>
+    <div class="contact-form">
+        <form role="form" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="sr-only">Formulaire de contact</h2>
+            <label for="name" class="sr-only">Votre nom</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required aria-required="true">
+            
+            <label for="email" class="sr-only">Votre email</label>
+            <input type="email" id="email" name="email" placeholder="Votre email" required aria-required="true">
+            
+            <label for="message" class="sr-only">Votre message</label>
+            <textarea id="message" name="message" placeholder="Votre message" rows="6" required aria-required="true"></textarea>
+            
+            <button type="submit" aria-label="Envoyer le message">Envoyer</button>
+        </form>
+    </div>
+    
+    <div class="contact-info">
+        <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div class="contact-item-text">
+                <h4>Email</h4>
+                <p>madiodio.fall@email.com</p>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-item-icon">📱</div>
+            <div class="contact-item-text">
+                <h4>Téléphone</h4>
+                <p>+221 77 123 45 67</p>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+                <h4>Localisation</h4>
+                <p>Saint-Louis, Sénégal</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mon Portfolio - Tous droits réservés</p>
+    <button id="themeToggle" class="theme-toggle" aria-label="Basculer le thème">🌙</button>
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut">↑</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
